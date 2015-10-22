@@ -3,4 +3,4 @@
  - 입력 데이터 : issues
  - 함수 : pull requests
  - 데이터로 추론하여 requests merge
- - 코드 성장 주기가 현재와 유사한 놈 선택
+ - 코드 성장 주기가 현재와 유사한 놈(dockers) 선택
